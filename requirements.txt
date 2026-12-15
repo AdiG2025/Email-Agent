@@ -1,0 +1,12 @@
+anthropic
+python-dotenv
+google-api-python-client
+google-auth-oauthlib
+google-auth-httplib2
+fastapi
+uvicorn[standard]
+jinja2
+python-multipart
+apscheduler>=3.10,<4
+itsdangerous
+bcrypt
